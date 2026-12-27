@@ -10,22 +10,26 @@
     "url": "https://github.com/ROhta/managed_explanation"
   },
   "engines": {
-    "node": ">=22.12.0"
+    "node": "^22.22.0 || ^24.11.0 || >=26.0.0"
   },
   "scripts": {
     "build": "slidev build",
     "dev": "slidev --open",
-    "export": "slidev export"
+    "export": "slidev export",
+    "check": "vp check",
+    "lint": "vp lint .",
+    "format": "vp fmt ."
   },
   "dependencies": {
-    "@slidev/cli": "^53.0.0",
+    "@slidev/cli": "^53.5.2",
     "@slidev/theme-shibainu": "^0.25.0",
-    "playwright-chromium": "^1.64.1"
+    "playwright-chromium": "^1.66.1"
   },
   "devDependencies": {
     "@iconify-json/bi": "^1.2.7",
     "@iconify-json/typcn": "^1.2.2",
     "@iconify-json/uim": "^1.2.3",
-    "@iconify-json/whh": "^1.2.0"
+    "@iconify-json/whh": "^1.2.0",
+    "vite-plus": "catalog:"
   }
 }
