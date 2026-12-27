@@ -10,7 +10,7 @@
     "url": "https://github.com/ROhta/managed_explanation"
   },
   "engines": {
-    "node": "^22.22.0 || ^24.11.0 || >=26.0.0"
+    "node": ">=26.0.0"
   },
   "scripts": {
     "build": "slidev build",
