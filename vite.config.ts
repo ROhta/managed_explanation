@@ -18,7 +18,7 @@ export default defineConfig({
     },
   },
   // Slidev の CLI（dev / build / export）はこのファイルも読むが、lint / fmt は vp だけが参照する。
-  // スライド本文（*.md）は整形で崩れるため対象外とし、設定ファイルのみを検査する。
+  // スライド本文（slides.md と slides/）は整形で崩れるため対象外とし、設定ファイルのみを検査する。
   lint: {
     ignorePatterns: ['dist/**', 'node_modules/**'],
     options: {typeAware: true, typeCheck: true},
@@ -31,7 +31,7 @@ export default defineConfig({
     ignorePatterns: [
       'dist/',
       'node_modules/',
-      '*.md',
+      'slides.md',
       'slides/',
       'public/',
       '.github/',
